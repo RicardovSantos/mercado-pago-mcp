@@ -12,6 +12,12 @@ Em produção ele **só lê**. Não existe ferramenta que cobre, reembolse, canc
 
 <p align="center"><img src="docs/images/fluxo-seguro.svg" alt="Leitura em produção, escrita só em conta de teste" width="90%"></p>
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Conferir Pix e cartão de contratos e testar cobranças sem gastar dinheiro de verdade dava trabalho. | Leitura completa com busca pela referência externa da cobrança, e ferramentas de teste que recusam a credencial de produção. |
+
 ## Ferramentas
 
 | Ferramenta | O que faz |
